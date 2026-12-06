@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+env/
+.venv/
+
+# Editor
+.vscode/
+
+# Data and training outputs (large or generated)
+train/
+preprocessed_landmarks/
+landmarks_output/
+my_gestures/
+model_training/*.pth
+model_training/*.pkl
+model_training/*.png
+model_training/model_config.json
+model_training/gesture_metrics_detailed.txt
+
+# Runtime files written by the app
+study_mode_config.json
+airtube_runtime_status.json

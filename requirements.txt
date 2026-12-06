@@ -1,0 +1,13 @@
+# AirTube - full app (launcher + gesture client + YouTube server)
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+torch
+opencv-python
+mediapipe
+selenium
+webdriver-manager
+# tkinter ships with Python (on Linux: sudo apt install python3-tk)
+# The launcher's alarm sound uses winsound, which is Windows-only.
